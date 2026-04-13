@@ -1,0 +1,4 @@
+#ifndef __CRACKNUTS_NUTS_HW_CONFIG_H__
+#define __CRACKNUTS_NUTS_HW_CONFIG_H__
+
+#endif /* __CRACKNUTS_NUTS_HW_CONFIG_H__ */
